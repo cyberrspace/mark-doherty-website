@@ -1,0 +1,6 @@
+images/temporary     Licensed stand-in photographs. Delete each one after replacing it.
+images/photos        Mark's own photographs.
+images/book-covers   Final book covers, uncropped and undistorted.
+images/blog          Pictures for blog posts.
+logos                Client logos.
+documents            PDFs, such as the-power-of-tides.pdf.
