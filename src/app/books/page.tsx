@@ -106,12 +106,10 @@ export default function BooksPage() {
             {jackCarmentTales.books.map((book, index) => (
               <li key={book.id}>
                 <Reveal delay={index * 0.06}>
-                  <div className="flex aspect-[72/100] items-end">
-                    <BookCover
-                      book={book}
-                      sizes="(min-width: 64rem) 17rem, 45vw"
-                    />
-                  </div>
+                  <BookCover
+                    book={book}
+                    sizes="(min-width: 64rem) 17rem, 45vw"
+                  />
                   <h3 className="mt-5 text-2xl text-forest">{book.title}</h3>
                   <p className="mt-2 text-[0.9375rem] text-brown">
                     {book.publication}

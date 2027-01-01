@@ -54,11 +54,11 @@ In `src/data/site-config.ts`, edit `month`, `day` and `year`. They appear on the
 
 ### Add a book cover
 
-1. Save the file in `public/images/book-covers`, for example `lyrical.jpg`.
+1. Save the file in `public/images/book-covers`, for example `lyrical-cover.jpg`. To line up with its neighbours, make it 1200 by 1800 pixels, or 1200 by 1600 for The Jack Carment Tales.
 2. In `src/data/books.ts`, add this to the book, using the picture's own width and height in pixels:
 
 ```ts
-cover: { src: "/images/book-covers/lyrical.jpg", width: 1200, height: 1800 },
+cover: { src: "/images/book-covers/lyrical-cover.jpg", width: 1200, height: 1800 },
 ```
 
 ### Replace a photograph
