@@ -11,16 +11,17 @@ export function HomeHero() {
       className="on-dark relative flex min-h-[max(34rem,calc(100svh-4.5rem))] items-end overflow-hidden bg-forest text-cream lg:min-h-[max(38rem,calc(100svh-5rem))]"
     >
       <Photo
-        photo={photos.hero}
+        photo={photos.sunset}
         eager
         sizes="100vw"
-        className="absolute inset-0"
-        imageClassName="object-[62%_50%]"
+        className="absolute inset-x-0 top-0 h-[74%] lg:h-[86%]"
+        imageClassName="object-[60%_45%]"
       />
-      {/* Darkens the area behind the text enough for AA contrast. */}
+      {/* The photograph stops short of the section, which lifts its bright horizon
+          above the headline. This fade hides the edge and keeps the text legible. */}
       <div
         aria-hidden
-        className="absolute inset-0 bg-linear-to-t from-forest via-forest/70 to-forest/5 lg:bg-linear-to-tr lg:via-forest/60 lg:to-transparent"
+        className="absolute inset-0 bg-linear-to-t from-forest from-[26%] via-forest/55 via-[58%] to-transparent lg:from-[14%]"
       />
       <div className="container-page relative pb-28 pt-24 md:pb-40 lg:pb-44">
         <Reveal when="load">

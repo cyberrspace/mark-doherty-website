@@ -7,7 +7,9 @@
 - [ ] The text and pictures of the 37 blog posts
 - [ ] The cropped Lyrical cover
 - [ ] Covers for the seven published books
-- [ ] Photographs of Mark, Colorado and Utah landscapes, and his music, to replace the seven temporary ones
+- [x] Photographs of Mark, landscapes and his music (received January 1, 2027)
+- [ ] The photographs Mark likes on his old Stories and Essays page and Sonnets page
+- [ ] Replacements for the last two stand-ins: the guitar (Lyrical page) and old books (Books page)
 - [ ] A logo, if one exists
 - [ ] The year of the January 29 event, and the bookstore's event page
 - [ ] His LinkedIn address. The site links to linkedin.com until then.
@@ -24,7 +26,6 @@ After Mark confirms a profile link, set `confirmed: true` in `src/data/site-conf
 
 - [ ] Save the "Power of Tides" PDF as `public/documents/the-power-of-tides.pdf` and update its address in `src/data/books.ts`. The current link stops working when the domain moves.
 - [ ] No "Temporary cover" or "Placeholder" text left on any page
-- [ ] `public/images/social-preview.jpg` replaced
 - [ ] `npm run lint`, `npm run typecheck` and `npm run build` all pass
 - [ ] Every external link opened by hand
 - [ ] Mark has approved the `vercel.app` preview

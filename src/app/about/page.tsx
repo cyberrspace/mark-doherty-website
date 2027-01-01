@@ -25,46 +25,44 @@ export default function AboutPage() {
         </h1>
       </div>
       <Photo
-        photo={photos.canyon}
+        photo={photos.lake}
         eager
-        sizes="100vw"
-        className="relative mt-10 h-[46svh] min-h-72 lg:mt-14 lg:h-[62svh]"
-        imageClassName="object-[50%_70%]"
+        sizes="(min-aspect-ratio: 3/1) 100vw, 175svh"
+        className="relative mt-10 h-[38svh] min-h-64 lg:mt-14 lg:h-[56svh]"
+        imageClassName="object-[75%_50%]"
       />
       <div className="container-page">
-        <Reveal className="py-16 lg:py-28 lg:pl-[25%]">
-          <p className={`${textClass} first-letter:float-left first-letter:mr-3 first-letter:mt-1.5 first-letter:font-serif first-letter:text-[5.2rem] first-letter:font-semibold first-letter:leading-[0.72] first-letter:text-forest`}>
-            {biography.early}
-          </p>
-        </Reveal>
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-20">
+        <div className="grid items-center gap-10 py-16 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-20 lg:py-28">
           <Photo
-            photo={photos.stream}
-            sizes="(min-width: 64rem) 34rem, 100vw"
-            className="relative aspect-[4/3] lg:aspect-[4/5]"
+            photo={photos.author}
+            sizes="(min-width: 64rem) 40rem, 100vw"
+            className="relative aspect-[10/9]"
           />
-          <Reveal className="space-y-7">
-            <p className={textClass}>{biography.teaching}</p>
-            <p className={textClass}>
-              {biography.booksBefore}
-              <Link
-                href="/"
-                className="text-forest underline decoration-gold underline-offset-4"
-              >
-                {biography.booksLink}
-              </Link>
-              {biography.booksAfter}
-            </p>
+          <Reveal>
+            <p className={textClass}>{biography.early}</p>
           </Reveal>
         </div>
-        <div className="grid items-center gap-10 py-16 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-20 lg:py-28">
+        <Reveal className="space-y-7 border-t border-gold py-16 lg:py-28 lg:pl-[25%]">
+          <p className={textClass}>{biography.teaching}</p>
+          <p className={textClass}>
+            {biography.booksBefore}
+            <Link
+              href="/"
+              className="text-forest underline decoration-gold underline-offset-4"
+            >
+              {biography.booksLink}
+            </Link>
+            {biography.booksAfter}
+          </p>
+        </Reveal>
+        <div className="grid items-center gap-10 pb-16 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-20 lg:pb-28">
           <Reveal className="order-2 lg:order-1">
             <p className={textClass}>{biography.today}</p>
           </Reveal>
           <Photo
-            photo={photos.guitar}
+            photo={photos.records}
             sizes="(min-width: 64rem) 34rem, 100vw"
-            className="relative order-1 aspect-[4/3] lg:order-2"
+            className="relative order-1 aspect-[5/6] lg:order-2"
           />
         </div>
       </div>

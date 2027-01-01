@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { photos } from "@/data/images";
 import { siteConfig } from "@/data/site-config";
 
 const socialImage = {
   url: "/images/social-preview.jpg",
   width: 1200,
   height: 630,
-  alt: "A clear river bending past golden autumn trees below a mountain ridge",
+  alt: photos.sunset.alt,
 };
 
 type PageMetadata = {

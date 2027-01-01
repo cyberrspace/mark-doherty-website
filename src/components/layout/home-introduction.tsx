@@ -11,9 +11,10 @@ export function HomeIntroduction() {
       className="grid bg-moss text-ivory on-dark lg:grid-cols-2"
     >
       <Photo
-        photo={photos.canyon}
+        photo={photos.author}
         sizes="(min-width: 64rem) 75vw, 130vw"
         className="relative min-h-80 sm:min-h-[28rem] lg:min-h-[42rem]"
+        imageClassName="object-[60%_50%]"
       />
       <Reveal className="flex max-w-2xl flex-col justify-center px-5 py-16 sm:px-8 lg:px-20 lg:py-28">
         <h2
