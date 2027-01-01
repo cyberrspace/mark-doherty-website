@@ -24,7 +24,7 @@ export default function SonnetsPage() {
           Some Unique Sonnets
         </h1>
         <Photo
-          photo={photos.pines}
+          photo={photos.snow}
           eager
           sizes="(min-width: 64rem) 32rem, 100vw"
           className="relative aspect-[16/9] lg:aspect-[4/3]"

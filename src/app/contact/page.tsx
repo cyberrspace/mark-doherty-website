@@ -18,7 +18,7 @@ export default function ContactPage() {
   return (
     <div className="grid lg:min-h-[calc(100svh-5rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <Photo
-        photo={photos.stream}
+        photo={photos.sunset}
         eager
         sizes="(min-width: 64rem) 42vw, 100vw"
         className="relative h-64 sm:h-80 lg:h-auto"

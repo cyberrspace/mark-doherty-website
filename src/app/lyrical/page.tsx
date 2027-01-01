@@ -91,8 +91,13 @@ export default function LyricalPage() {
 
       <section
         aria-labelledby="book-title"
-        className="container-page py-20 lg:py-32 lg:pl-[calc(25%+2rem)]"
+        className="container-page grid gap-12 py-20 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20 lg:py-32"
       >
+        <Photo
+          photo={photos.records}
+          sizes="(min-width: 64rem) 32rem, 100vw"
+          className="relative aspect-[5/6] lg:sticky lg:top-28 lg:self-start"
+        />
         <Reveal>
           <h2 id="book-title" className="text-5xl text-forest lg:text-6xl">
             About the book
@@ -116,9 +121,16 @@ export default function LyricalPage() {
         aria-labelledby="author-title"
         className="container-page grid gap-10 py-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-16 lg:py-32"
       >
-        <h2 id="author-title" className="text-5xl text-forest lg:text-6xl">
-          About the author
-        </h2>
+        <div>
+          <h2 id="author-title" className="text-5xl text-forest lg:text-6xl">
+            About the author
+          </h2>
+          <Photo
+            photo={photos.author}
+            sizes="(min-width: 64rem) 26rem, 100vw"
+            className="relative mt-8 aspect-[10/9]"
+          />
+        </div>
         <Reveal>
           <div className="max-w-[62ch] space-y-6 text-lg leading-[1.8]">
             <p>{biography.early}</p>
