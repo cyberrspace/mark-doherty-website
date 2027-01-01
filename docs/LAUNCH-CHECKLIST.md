@@ -4,7 +4,8 @@
 
 - [x] The text of all five sonnets (received January 1, 2027). Seven typing slips were corrected, so Mark should read them once.
 - [ ] Mark's answer on one line in Summerfull: "which burgeons form the trees" may be meant as "from the trees". It is shown as he typed it.
-- [ ] The text of the eight blog posts from 2025 and 2026. Mark wants no pictures with them.
+- [x] The text of the eight blog posts from 2025 and 2026 (received January 1, 2027). Five spelling slips were corrected.
+- [ ] Whether the March 2025 post, titled "Vernal Equinox 2024", should say 2025. It keeps its original title until Mark answers.
 - [x] Covers for Lyrical and seven published books (received January 1, 2027)
 - [ ] The cover of Interstices, the only one missing
 - [ ] The original Yucca Braids cover file. The one in use was restored from a photograph of a screen.
