@@ -61,7 +61,7 @@ Do this only after the launch checklist is complete, because the old website sto
 1. Before anything else, save the old site's text, images and the "Power of Tides" PDF.
 2. In the Vercel project, open **Settings > Domains** and add `www.moenkopimemories.org`. Add `moenkopimemories.org` too and set it to redirect to the `www` address, which is the one the site uses.
 3. Vercel shows the exact DNS records for this project: an **A** record for `moenkopimemories.org` and a **CNAME** record for `www`. Copy the values shown there, not values from another guide.
-4. Sign in where the domain's DNS is managed (usually the registrar). Replace the existing A, AAAA or CNAME records for those two names with Vercel's.
+4. Sign in where the domain's DNS is managed. Mark moved both the domain and the website to Articulation (articulationsites.com), so start there. Replace the existing A, AAAA or CNAME records for those two names with Vercel's.
 5. Leave all other records alone, above all **MX** and **TXT** records, which handle email.
 6. Wait for Vercel to mark both names as valid. DNS changes can take time to spread.
 

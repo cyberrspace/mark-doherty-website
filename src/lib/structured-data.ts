@@ -45,7 +45,7 @@ export function bookJsonLd(book: Book): JsonLdObject {
     "@type": "Book",
     name: book.subtitle ? `${book.title}: ${book.subtitle}` : book.title,
     author: authorReference,
-    ...(book.description ? { description: book.description } : {}),
+    ...(book.description ? { description: book.description.replace(/\s+/g, " ") } : {}),
     ...(book.cover ? { image: `${siteConfig.url}${book.cover.src}` } : {}),
     ...(book.series
       ? { isPartOf: { "@type": "BookSeries", name: book.series } }

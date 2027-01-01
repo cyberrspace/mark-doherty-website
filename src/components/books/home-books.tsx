@@ -17,13 +17,13 @@ export function HomeBooks() {
           All books, stories, and essays
         </TextLink>
       </Reveal>
-      <ul className="mt-12 grid gap-12 sm:grid-cols-3 sm:gap-8 lg:mt-16 lg:gap-16">
+      <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-12 lg:mt-16 lg:grid-cols-4 lg:gap-x-12">
         {standaloneBooks.map((book, index) => (
           <li key={book.id}>
-            <Reveal delay={index * 0.08} className="max-w-72 sm:max-w-none">
+            <Reveal delay={index * 0.08}>
               <BookCard
                 book={book}
-                sizes="(min-width: 78rem) 22rem, (min-width: 40rem) 30vw, 18rem"
+                sizes="(min-width: 64rem) 17rem, 45vw"
               />
             </Reveal>
           </li>

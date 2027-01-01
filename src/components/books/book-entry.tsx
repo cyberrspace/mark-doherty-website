@@ -33,7 +33,11 @@ export function BookEntry({ book }: { book: Book }) {
             <p className="text-brown">{book.publication}</p>
           ) : null}
           {book.description ? (
-            <p className="mt-5 max-w-[62ch]">{book.description}</p>
+            <div className="mt-5 max-w-[62ch] space-y-4">
+              {book.description.split("\n\n").map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
           ) : null}
           <div className="mt-5">
             <PurchaseLinks book={book} />

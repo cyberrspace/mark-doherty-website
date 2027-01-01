@@ -31,7 +31,7 @@ Open http://localhost:3000. Pages refresh as you save.
 | `/sonnets` | Some Unique Sonnets |
 | `/lyrical` | Lyrical book feature |
 | `/blog` | All blog posts by year |
-| `/blog/[slug]` | 37 blog posts, at their original addresses |
+| `/blog/[slug]` | The eight posts from 2025 and 2026, at their original addresses |
 | `/contact` | Contact |
 
 Addresses from the previous website redirect permanently. They are listed in `next.config.ts`.

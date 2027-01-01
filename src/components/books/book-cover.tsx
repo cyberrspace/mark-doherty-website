@@ -25,7 +25,7 @@ export function BookCover({ book, sizes, className = "" }: BookCoverProps) {
         height={book.cover.height}
         sizes={sizes}
         alt={`Cover of ${book.title} by Mark Doherty`}
-        className={`h-auto w-full shadow-cover ${className}`}
+        className={`h-auto w-full shadow-cover outline-1 -outline-offset-1 outline-charcoal/10 ${className}`}
       />
     );
   }

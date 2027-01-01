@@ -2,9 +2,10 @@ import { lyricalPreorderUrl } from "@/data/site-config";
 import type { Book, BookSeries, ShortWork } from "@/types";
 
 /**
- * To add a real cover: put the file in public/images/book-covers and set
- * `cover: { src: "/images/book-covers/lyrical.jpg", width: 1200, height: 1800 }`
- * using the file’s own pixel size, so it is never stretched.
+ * Covers are in public/images/book-covers. Set `width` and `height` to the
+ * file’s own pixel size, so a cover is never stretched. Interstices still
+ * needs one. Descriptions are the publishers’ own words. Start a new
+ * paragraph with \n\n.
  */
 export const lyrical: Book = {
   id: "lyrical",
@@ -13,6 +14,11 @@ export const lyrical: Book = {
   publication: "Unsolicited Press, January 2027",
   description:
     "Lyrical invites readers to discover how certain folk and popular songs become experiences rich in memoir, cultural context, teachable moments, and literary excellence. Celebrating a renaissance of American folk and popular songwriting, the book blends storytelling with classroom anecdotes that merit each chosen lyrical song as being extraordinary.",
+  cover: {
+    src: "/images/book-covers/lyrical.jpg",
+    width: 1200,
+    height: 1800,
+  },
   tone: "gold",
   links: [{ label: "Preorder Lyrical", href: lyricalPreorderUrl }],
 };
@@ -37,6 +43,13 @@ export const walkingNaturalPathways: Book = {
   id: "walking-natural-pathways",
   title: "Walking Natural Pathways",
   publication: "Poetry chapbook. Unsolicited Press, 2018",
+  description:
+    "Walking Natural Pathways is eclectic, each section its own ecosystem. Doherty pays special attention to the natural world, celebrating it with diverse and stylistic poems.",
+  cover: {
+    src: "/images/book-covers/walking-natural-pathways.jpg",
+    width: 1200,
+    height: 1816,
+  },
   tone: "moss",
   links: [
     {
@@ -54,6 +67,13 @@ export const creativityTeaching: Book = {
   id: "creativity-teaching-and-natural-inspiration",
   title: "Creativity, Teaching, and Natural Inspiration",
   publication: "Anecdote-filled nonfiction. Unsolicited Press, 2019",
+  description:
+    "Creativity, Teaching, and Natural Inspiration follows the evolution of a high school English teacher as he develops a creative and innovative teaching style despite being juxtaposed against a public education system bent on didactic, normalizing regulations and political demands.\n\nDoherty crafts an engaging nonfiction story that utilizes memoir, anecdote, poetry, and dialogue to explore how mixing creativity and pedagogy can change the way budding students visualize creative writing: A chunk of firewood plunked on a classroom table becomes part of a sawmill, a mine timber, an Anasazi artifact...it also becomes a poem, a song, an essay, and a memoir. The long, slender feather of a Sandhill Crane evokes Muir, Thoreau, Audubon, Leopold, Carson...even parables of lore and magic.\n\nCreativity holds the stitches of this book together and runs throughout each chapter like fragrant woodsmoke.",
+  cover: {
+    src: "/images/book-covers/creativity-teaching-and-natural-inspiration.jpg",
+    width: 1200,
+    height: 1836,
+  },
   tone: "ivory",
   links: [
     {
@@ -79,6 +99,31 @@ export const interstices: Book = {
   ],
 };
 
+export const yuccaBraids: Book = {
+  id: "yucca-braids",
+  title: "Yucca Braids",
+  subtitle: "A poetic wilderness dedicated to places in the West",
+  publication: "Poetry. Ebook, 2023",
+  description:
+    "This is one of Mark’s early poetry volumes, inspired by places and experiences in the great outdoors of the West.",
+  cover: {
+    src: "/images/book-covers/yucca-braids.jpg",
+    width: 1200,
+    height: 1662,
+  },
+  tone: "moss",
+  links: [
+    {
+      label: "Apple Books",
+      href: "https://books.apple.com/ca/book/yucca-braids/id6473284594",
+    },
+    {
+      label: "Barnes & Noble",
+      href: "https://www.barnesandnoble.com/w/yucca-braids-mark-doherty/1144421580",
+    },
+  ],
+};
+
 export const jackCarmentTales: BookSeries = {
   id: "the-jack-carment-tales",
   title: "The Jack Carment Tales",
@@ -89,6 +134,11 @@ export const jackCarmentTales: BookSeries = {
       title: "The Howling of Holcomb Peak",
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2013",
+      cover: {
+        src: "/images/book-covers/the-howling-of-holcomb-peak.jpg",
+        width: 1200,
+        height: 1561,
+      },
       tone: "forest",
       links: [
         {
@@ -102,6 +152,11 @@ export const jackCarmentTales: BookSeries = {
       title: "The Light of Shimmering Cove",
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2013",
+      cover: {
+        src: "/images/book-covers/the-light-of-shimmering-cove.jpg",
+        width: 1200,
+        height: 1377,
+      },
       tone: "moss",
       links: [
         {
@@ -115,6 +170,11 @@ export const jackCarmentTales: BookSeries = {
       title: "The Gliding Through Nordic Fields",
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2024",
+      cover: {
+        src: "/images/book-covers/the-gliding-through-nordic-fields.jpg",
+        width: 1151,
+        height: 1594,
+      },
       tone: "ivory",
       links: [
         {
@@ -128,6 +188,11 @@ export const jackCarmentTales: BookSeries = {
       title: "The Cascading of Mountain Poetry",
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2024",
+      cover: {
+        src: "/images/book-covers/the-cascading-of-mountain-poetry.jpg",
+        width: 1163,
+        height: 1600,
+      },
       tone: "brown",
       links: [
         {
@@ -142,6 +207,7 @@ export const jackCarmentTales: BookSeries = {
 export const standaloneBooks: Book[] = [
   walkingNaturalPathways,
   creativityTeaching,
+  yuccaBraids,
   interstices,
 ];
 

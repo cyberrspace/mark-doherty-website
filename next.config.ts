@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { retiredPostSlugs } from "./src/data/retired-posts";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -26,6 +27,11 @@ const nextConfig: NextConfig = {
       { source: "/blog/archive", destination: "/blog", permanent: true },
       { source: "/blog/archives/:path*", destination: "/blog", permanent: true },
       { source: "/blog/previous/:path*", destination: "/blog", permanent: true },
+      ...retiredPostSlugs.map((slug) => ({
+        source: `/blog/${slug}`,
+        destination: "/blog",
+        permanent: true,
+      })),
       { source: "/c/cart", destination: "/books", permanent: true },
       // Two older share links used a different spelling from the post address.
       {

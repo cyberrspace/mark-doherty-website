@@ -24,7 +24,12 @@ export const metadata: Metadata = pageMetadata({
   path: "/lyrical",
 });
 
-const authorProfiles = [profiles.amazon, profiles.goodreads, profiles.youtube];
+const authorProfiles = [
+  profiles.amazon,
+  profiles.goodreads,
+  profiles.youtube,
+  profiles.linkedin,
+];
 
 export default function LyricalPage() {
   return (

@@ -17,4 +17,4 @@ When a file exists, its placeholder disappears, the page is offered to search en
 
 Name the file after the last part of the post's address. For example, the post at
 `/blog/winter-solstice-2026-seeking-spaces` uses `winter-solstice-2026-seeking-spaces.txt`.
-All 37 names are listed as `slug` in `src/data/blog.ts`.
+All eight names are listed as `slug` in `src/data/blog.ts`.
