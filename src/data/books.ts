@@ -3,8 +3,9 @@ import type { Book, BookSeries, ShortWork } from "@/types";
 
 /**
  * Covers are in public/images/book-covers. Set `width` and `height` to the
- * file’s own pixel size, so a cover is never stretched. Interstices still
- * needs one. Descriptions are the publishers’ own words. Start a new
+ * file’s own pixel size, so a cover is never stretched. Covers in a row share
+ * one shape, so they line up: 1200 by 1800 for single books, 1200 by 1600 for
+ * The Jack Carment Tales. Interstices still needs a cover. Descriptions are the publishers’ own words. Start a new
  * paragraph with \n\n.
  */
 export const lyrical: Book = {
@@ -15,7 +16,7 @@ export const lyrical: Book = {
   description:
     "Lyrical invites readers to discover how certain folk and popular songs become experiences rich in memoir, cultural context, teachable moments, and literary excellence. Celebrating a renaissance of American folk and popular songwriting, the book blends storytelling with classroom anecdotes that merit each chosen lyrical song as being extraordinary.",
   cover: {
-    src: "/images/book-covers/lyrical.jpg",
+    src: "/images/book-covers/lyrical-cover.jpg",
     width: 1200,
     height: 1800,
   },
@@ -46,9 +47,9 @@ export const walkingNaturalPathways: Book = {
   description:
     "Walking Natural Pathways is eclectic, each section its own ecosystem. Doherty pays special attention to the natural world, celebrating it with diverse and stylistic poems.",
   cover: {
-    src: "/images/book-covers/walking-natural-pathways.jpg",
+    src: "/images/book-covers/walking-natural-pathways-cover.jpg",
     width: 1200,
-    height: 1816,
+    height: 1800,
   },
   tone: "moss",
   links: [
@@ -70,9 +71,9 @@ export const creativityTeaching: Book = {
   description:
     "Creativity, Teaching, and Natural Inspiration follows the evolution of a high school English teacher as he develops a creative and innovative teaching style despite being juxtaposed against a public education system bent on didactic, normalizing regulations and political demands.\n\nDoherty crafts an engaging nonfiction story that utilizes memoir, anecdote, poetry, and dialogue to explore how mixing creativity and pedagogy can change the way budding students visualize creative writing: A chunk of firewood plunked on a classroom table becomes part of a sawmill, a mine timber, an Anasazi artifact...it also becomes a poem, a song, an essay, and a memoir. The long, slender feather of a Sandhill Crane evokes Muir, Thoreau, Audubon, Leopold, Carson...even parables of lore and magic.\n\nCreativity holds the stitches of this book together and runs throughout each chapter like fragrant woodsmoke.",
   cover: {
-    src: "/images/book-covers/creativity-teaching-and-natural-inspiration.jpg",
+    src: "/images/book-covers/creativity-teaching-and-natural-inspiration-cover.jpg",
     width: 1200,
-    height: 1836,
+    height: 1800,
   },
   tone: "ivory",
   links: [
@@ -107,9 +108,9 @@ export const yuccaBraids: Book = {
   description:
     "This is one of Mark’s early poetry volumes, inspired by places and experiences in the great outdoors of the West.",
   cover: {
-    src: "/images/book-covers/yucca-braids.jpg",
+    src: "/images/book-covers/yucca-braids-cover.jpg",
     width: 1200,
-    height: 1662,
+    height: 1800,
   },
   tone: "moss",
   links: [
@@ -135,9 +136,9 @@ export const jackCarmentTales: BookSeries = {
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2013",
       cover: {
-        src: "/images/book-covers/the-howling-of-holcomb-peak.jpg",
+        src: "/images/book-covers/the-howling-of-holcomb-peak-cover.jpg",
         width: 1200,
-        height: 1561,
+        height: 1600,
       },
       tone: "forest",
       links: [
@@ -153,9 +154,9 @@ export const jackCarmentTales: BookSeries = {
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2013",
       cover: {
-        src: "/images/book-covers/the-light-of-shimmering-cove.jpg",
+        src: "/images/book-covers/the-light-of-shimmering-cove-cover.jpg",
         width: 1200,
-        height: 1377,
+        height: 1600,
       },
       tone: "moss",
       links: [
@@ -171,9 +172,9 @@ export const jackCarmentTales: BookSeries = {
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2024",
       cover: {
-        src: "/images/book-covers/the-gliding-through-nordic-fields.jpg",
-        width: 1151,
-        height: 1594,
+        src: "/images/book-covers/the-gliding-through-nordic-fields-cover.jpg",
+        width: 1200,
+        height: 1600,
       },
       tone: "ivory",
       links: [
@@ -189,8 +190,8 @@ export const jackCarmentTales: BookSeries = {
       series: "The Jack Carment Tales",
       publication: "Ebook. Smashwords, 2024",
       cover: {
-        src: "/images/book-covers/the-cascading-of-mountain-poetry.jpg",
-        width: 1163,
+        src: "/images/book-covers/the-cascading-of-mountain-poetry-cover.jpg",
+        width: 1200,
         height: 1600,
       },
       tone: "brown",
