@@ -16,6 +16,7 @@ export const navigation: NavItem[] = [
         label: "Creativity, Teaching, and Natural Inspiration",
         href: "/books#creativity-teaching-and-natural-inspiration",
       },
+      { label: "Yucca Braids", href: "/books#yucca-braids" },
       { label: "Interstices", href: "/books#interstices" },
       { label: "The Jack Carment Tales", href: "/books#the-jack-carment-tales" },
       { label: "Stories and essays", href: "/books#stories-and-essays" },

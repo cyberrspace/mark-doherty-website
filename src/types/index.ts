@@ -20,7 +20,7 @@ export type Book = {
   series?: string;
   /** Short factual line, such as the publisher and date. */
   publication?: string;
-  /** Leave empty until the client supplies a description. */
+  /** Leave empty until the client supplies a description. \n\n starts a new paragraph. */
   description?: string;
   /** Leave empty to show a typeset temporary cover. */
   cover?: BookCoverImage;

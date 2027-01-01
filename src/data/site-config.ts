@@ -81,10 +81,9 @@ export const profiles: Record<ProfileId, Profile> = {
   linkedin: {
     id: "linkedin",
     name: "LinkedIn",
-    // TEMPORARY: replace with Mark's own profile address.
-    href: "https://www.linkedin.com/",
-    accessibleLabel: "LinkedIn",
-    confirmed: false,
+    href: "https://www.linkedin.com/in/mark-doherty-7395b7b4",
+    accessibleLabel: "Mark Doherty on LinkedIn",
+    confirmed: true,
   },
 };
 

@@ -68,7 +68,7 @@ export default function SonnetsPage() {
                     sonnet.stanzas.map((lines, stanza) => (
                       <p
                         key={stanza}
-                        className="mt-7 font-serif text-[1.375rem] font-medium leading-[1.65] first:mt-0 lg:text-2xl lg:leading-[1.7]"
+                        className="mt-7 font-serif text-[1.1875rem] font-medium leading-[1.75] first:mt-0 sm:text-[1.375rem] sm:leading-[1.65] lg:text-2xl lg:leading-[1.7]"
                       >
                         {lines.map((line, index) => (
                           // A turned line hangs, so it never looks like a new one.

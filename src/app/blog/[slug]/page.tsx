@@ -48,7 +48,7 @@ export default async function BlogPostPage({
   const older = posts[index + 1];
 
   return (
-    <>
+    <div className="lake-wash">
       <article className="container-page pb-16 pt-10 lg:pb-24 lg:pt-14">
         <div className="mx-auto max-w-[46rem]">
           <Link
@@ -113,7 +113,7 @@ export default async function BlogPostPage({
         </div>
       </nav>
       {post.paragraphs ? <JsonLd data={blogPostJsonLd(post)} /> : null}
-    </>
+    </div>
   );
 }
 

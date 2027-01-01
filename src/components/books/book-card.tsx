@@ -18,14 +18,19 @@ export function BookCard({
 }: BookCardProps) {
   return (
     <Link href={`/books#${anchor}`} className="group block">
-      <BookCover
-        book={book}
-        sizes={sizes}
-        className="transition-transform duration-500 ease-out group-hover:-translate-y-2 motion-reduce:transform-none"
-      />
+      {/* Covers differ in shape, so they stand on one line, like a shelf. */}
+      <div
+        className={`flex items-end ${size === "large" ? "aspect-[65/100]" : "aspect-[72/100]"}`}
+      >
+        <BookCover
+          book={book}
+          sizes={sizes}
+          className="transition-transform duration-500 ease-out group-hover:-translate-y-2 motion-reduce:transform-none"
+        />
+      </div>
       <h3
         className={`mt-5 text-forest decoration-gold decoration-1 underline-offset-4 group-hover:underline ${
-          size === "large" ? "text-[1.75rem]" : "text-xl"
+          size === "large" ? "text-2xl sm:text-[1.75rem]" : "text-xl"
         }`}
       >
         {book.title}
