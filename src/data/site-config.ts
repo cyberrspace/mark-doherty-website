@@ -18,9 +18,9 @@ export const lyricalPreorderUrl =
   "https://www.unsolicitedpress.com/shop/p/lyrical";
 
 /**
- * The January 29 book event.
- * Set `year` once Mark confirms it (for example 2027). Until then the site
- * shows the date without a year and leaves the event out of search data.
+ * The January 29, 2027 book event.
+ * For a date without a confirmed year, set `year: null`. The site then shows
+ * no year and leaves the event out of search data.
  */
 export const authorEvent: AuthorEvent = {
   title: "Reading, acoustic music, and book signing",
@@ -32,7 +32,7 @@ export const authorEvent: AuthorEvent = {
   location: "Sandy, Utah",
   month: 1,
   day: 29,
-  year: null,
+  year: 2027,
   startTime: "19:00",
   endTime: "21:00",
   timeLabel: "7:00 PM–9:00 PM",

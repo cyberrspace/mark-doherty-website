@@ -11,7 +11,8 @@
 - [ ] The photographs Mark likes on his old Stories and Essays page and Sonnets page
 - [ ] Replacements for the last two stand-ins: the guitar (Lyrical page) and old books (Books page)
 - [ ] A logo, if one exists
-- [ ] The year of the January 29 event, and the bookstore's event page
+- [x] The year of the January 29 event: 2027 (confirmed January 1, 2027)
+- [ ] The bookstore's page for the event
 - [ ] His LinkedIn address. The site links to linkedin.com until then.
 - [ ] His Teachers Pay Teachers store address. The site uses the old site's search link.
 - [ ] Confirmation of the Goodreads and Book DNA links

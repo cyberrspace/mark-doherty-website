@@ -48,9 +48,9 @@ Addresses from the previous website redirect permanently. They are listed in `ne
 | Blog post list | `src/data/blog.ts` |
 | Blog post and sonnet text | `content/` (see `content/README.md`) |
 
-### Set the event year
+### Update the event
 
-In `src/data/site-config.ts`, change `year: null` to the confirmed year, such as `year: 2027`. The year then appears on the site and in the search data. Add the official event address to `url` to show an "Event details" button.
+In `src/data/site-config.ts`, edit `month`, `day` and `year`. They appear on the site and in the search data. If a year isn't confirmed, use `year: null` and none is shown. Add the official event address to `url` to show an "Event details" button.
 
 ### Add a book cover
 
