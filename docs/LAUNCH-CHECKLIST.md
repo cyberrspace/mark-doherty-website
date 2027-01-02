@@ -10,7 +10,8 @@
 - [ ] The cover of Interstices, the only one missing
 - [ ] The original Yucca Braids cover file. The one in use was restored from a photograph of a screen.
 - [x] Photographs of Mark, landscapes and his music (received January 1, 2027)
-- [ ] The balanced rock tower photograph, for the Books page, and "Background 8", for the Sonnets page
+- [ ] The balanced rock tower photograph, for the Books page
+- [x] A photograph for the Sonnets page (sailboat at sunset, received January 2, 2027). Confirm it is the one Mark calls "Background 8".
 - [ ] A replacement for the guitar stand-in on the Lyrical page, if Mark has one
 - [ ] A logo, if one exists
 - [x] The year of the January 29 event: 2027 (confirmed January 1, 2027)

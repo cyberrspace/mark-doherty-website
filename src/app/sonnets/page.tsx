@@ -19,15 +19,15 @@ export default function SonnetsPage() {
 
   return (
     <div className="paper">
-      <header className="container-page grid items-end gap-10 pt-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:pt-20">
+      <header className="container-page grid items-end gap-10 pt-14 lg:grid-cols-2 lg:gap-16 lg:pt-20">
         <h1 className="pb-2 text-6xl text-forest sm:text-7xl lg:text-8xl">
           Some Unique Sonnets
         </h1>
         <Photo
-          photo={photos.snow}
+          photo={photos.sailboat}
           eager
-          sizes="(min-width: 64rem) 32rem, 100vw"
-          className="relative aspect-[16/9] lg:aspect-[4/3]"
+          sizes="(min-width: 64rem) 36rem, 100vw"
+          className="relative aspect-[4/3]"
         />
       </header>
       <div className="container-page grid gap-12 py-16 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-16 lg:py-28">
