@@ -7,7 +7,8 @@
 - [x] The text of the eight blog posts from 2025 and 2026 (received January 1, 2027). Five spelling slips were corrected.
 - [ ] Whether the March 2025 post, titled "Vernal Equinox 2024", should say 2025. It keeps its original title until Mark answers.
 - [x] Covers for Lyrical and seven published books (received January 1, 2027)
-- [ ] The cover of Interstices, the only one missing
+- [x] The cover of Interstices (received January 2, 2027)
+- [ ] A larger file of the Interstices cover, if Mark has one. The one received is 300 by 375 pixels.
 - [ ] The original Yucca Braids cover file. The one in use was restored from a photograph of a screen.
 - [x] Photographs of Mark, landscapes and his music (received January 1, 2027)
 - [x] The balanced rock tower photograph, for the Books page (received January 2, 2027)
@@ -29,7 +30,7 @@ After Mark confirms a profile link, set `confirmed: true` in `src/data/site-conf
 ## Before the domain moves
 
 - [x] The "Power of Tides" PDF is hosted on this site, so its link keeps working when the domain moves
-- [ ] No "Temporary cover" or "Placeholder" text left on any page
+- [x] No "Temporary cover" or "Placeholder" text left on any page
 - [ ] `npm run lint`, `npm run typecheck` and `npm run build` all pass
 - [ ] Every external link opened by hand
 - [ ] Mark has approved the `vercel.app` preview

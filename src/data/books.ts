@@ -5,7 +5,7 @@ import type { Book, BookSeries, ShortWork } from "@/types";
  * Covers are in public/images/book-covers. Set `width` and `height` to the
  * file’s own pixel size, so a cover is never stretched. Covers in a row share
  * one shape, so they line up: 1200 by 1800 for single books, 1200 by 1600 for
- * The Jack Carment Tales. Interstices still needs a cover. Descriptions are the publishers’ own words. Start a new
+ * The Jack Carment Tales. Descriptions are the publishers’ own words. Start a new
  * paragraph with \n\n.
  */
 export const lyrical: Book = {
@@ -91,6 +91,11 @@ export const interstices: Book = {
   subtitle:
     "Outdoors, Out West, Out of the Ordinary & Memorable Desert and Mountain Moments",
   publication: "Ebook. Smashwords, 2013",
+  cover: {
+    src: "/images/book-covers/interstices-cover.jpg",
+    width: 1200,
+    height: 1800,
+  },
   tone: "brown",
   links: [
     {
