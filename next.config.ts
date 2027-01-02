@@ -32,6 +32,11 @@ const nextConfig: NextConfig = {
         destination: "/blog",
         permanent: true,
       })),
+      {
+        source: "/storage/39598/:path*",
+        destination: "/documents/the-power-of-tides.pdf",
+        permanent: true,
+      },
       { source: "/c/cart", destination: "/books", permanent: true },
       // Two older share links used a different spelling from the post address.
       {

@@ -10,7 +10,7 @@
 - [ ] The cover of Interstices, the only one missing
 - [ ] The original Yucca Braids cover file. The one in use was restored from a photograph of a screen.
 - [x] Photographs of Mark, landscapes and his music (received January 1, 2027)
-- [ ] The balanced rock tower photograph, for the Books page
+- [x] The balanced rock tower photograph, for the Books page (received January 2, 2027)
 - [x] A photograph for the Sonnets page (sailboat at sunset, received January 2, 2027). Confirm it is the one Mark calls "Background 8".
 - [ ] A replacement for the guitar stand-in on the Lyrical page, if Mark has one
 - [ ] A logo, if one exists
@@ -28,7 +28,7 @@ After Mark confirms a profile link, set `confirmed: true` in `src/data/site-conf
 
 ## Before the domain moves
 
-- [ ] Save the "Power of Tides" PDF as `public/documents/the-power-of-tides.pdf` and update its address in `src/data/books.ts`. The current link stops working when the domain moves.
+- [x] The "Power of Tides" PDF is hosted on this site, so its link keeps working when the domain moves
 - [ ] No "Temporary cover" or "Placeholder" text left on any page
 - [ ] `npm run lint`, `npm run typecheck` and `npm run build` all pass
 - [ ] Every external link opened by hand

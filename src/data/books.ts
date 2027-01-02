@@ -257,10 +257,7 @@ export const shortWorks: ShortWork[] = [
       "The Power of Tides, The Impulses of Mankind: A Marxist and Cultural Materialist View of Conrad’s Heart of Darkness",
     venue: "Pennsylvania English Literary Journal",
     details: "Volume IX, Issue 2, Summer 2017",
-    // BEFORE LAUNCH: save this PDF as public/documents/the-power-of-tides.pdf and
-    // change the address to "/documents/the-power-of-tides.pdf". The current
-    // address stops working when the domain moves to this website.
-    href: "https://www.moenkopimemories.org/storage/39598/01a22f09-5986-7350-a2ee-b08de1b4d960/the_power_of_tides_the_impulses_of_mankind-a_marxist_and_cultural_materialist_view_of_conrads_heart_of_darkness__by_mark_a_doherty.pdf?download=1",
+    href: "/documents/the-power-of-tides.pdf",
     linkLabel: "Download PDF",
   },
 ];

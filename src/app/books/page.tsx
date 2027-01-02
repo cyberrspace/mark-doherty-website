@@ -29,24 +29,19 @@ export const metadata: Metadata = pageMetadata({
 export default function BooksPage() {
   return (
     <>
-      <header className="on-dark relative overflow-hidden bg-charcoal text-cream">
-        <Photo
-          photo={photos.books}
-          decorative
-          eager
-          sizes="100vw"
-          className="absolute inset-0"
-          imageClassName="object-[70%_50%]"
-        />
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-linear-to-r from-charcoal/80 via-charcoal/45 to-transparent"
-        />
-        <div className="container-page relative py-24 lg:py-36">
-          <h1 className="max-w-[15ch] text-5xl sm:text-6xl lg:text-[5.25rem] lg:leading-none">
+      <header className="on-dark relative bg-forest text-cream">
+        <div className="container-page flex items-center py-14 sm:py-20 lg:h-[38rem] lg:py-0">
+          <h1 className="max-w-[15ch] text-5xl sm:text-6xl lg:max-w-[calc(41.666%-2rem)] lg:text-[3.25rem] xl:text-[4.25rem] xl:leading-none">
             {title}
           </h1>
         </div>
+        <Photo
+          photo={photos.rockTower}
+          eager
+          sizes="(min-width: 64rem) 59vw, 100vw"
+          className="relative aspect-[4/3] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-7/12"
+          imageClassName="object-[50%_47%]"
+        />
       </header>
 
       <div className="container-page">
