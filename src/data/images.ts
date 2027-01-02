@@ -6,8 +6,8 @@ const bySa2 = {
 };
 
 /**
- * Mark's own photographs are in public/images/photos. Two licensed stand-ins
- * remain, marked `temporary: true`. To replace one, put the new file in
+ * Mark's own photographs are in public/images/photos. One licensed
+ * stand-in remains, marked `temporary: true`. To replace it, put the new file in
  * public/images/photos, update src, width, height and alt, set `temporary` to
  * false and delete `credit`. The footer credits update by themselves.
  */
@@ -47,6 +47,13 @@ export const photos = {
     alt: "Records, cassettes, and CDs on a wooden floor, including albums by Kate Wolf, Gordon Lightfoot, John Denver, Bob Dylan, and Paul Simon",
     temporary: false,
   },
+  rockTower: {
+    src: "/images/photos/balanced-rock-tower.jpg",
+    width: 2000,
+    height: 1500,
+    alt: "A tall tower of balanced stones on a rocky lakeshore, with a forested hill across the water",
+    temporary: false,
+  },
   guitar: {
     src: "/images/temporary/acoustic-guitar.jpg",
     width: 2400,
@@ -56,18 +63,6 @@ export const photos = {
     credit: {
       title: "Classic Guitar Detail",
       photographer: "Sten Jørgen Pettersen",
-      ...bySa2,
-    },
-  },
-  books: {
-    src: "/images/temporary/old-books.jpg",
-    width: 2400,
-    height: 1500,
-    alt: "Worn cloth spines of a stack of old books",
-    temporary: true,
-    credit: {
-      title: "Some Light Reading",
-      photographer: "Brandilyn Carpenter",
       ...bySa2,
     },
   },

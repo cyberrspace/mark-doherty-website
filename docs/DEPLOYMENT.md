@@ -58,7 +58,7 @@ From then on, each push to `main` updates the live site. Pushes to other branche
 
 Do this only after the launch checklist is complete, because the old website stops showing at this address.
 
-1. Before anything else, save the old site's text, images and the "Power of Tides" PDF.
+1. Before anything else, save any text and images you still want from the old site.
 2. In the Vercel project, open **Settings > Domains** and add `www.moenkopimemories.org`. Add `moenkopimemories.org` too and set it to redirect to the `www` address, which is the one the site uses.
 3. Vercel shows the exact DNS records for this project: an **A** record for `moenkopimemories.org` and a **CNAME** record for `www`. Copy the values shown there, not values from another guide.
 4. Sign in where the domain's DNS is managed. Mark moved both the domain and the website to Articulation (articulationsites.com), so start there. Replace the existing A, AAAA or CNAME records for those two names with Vercel's.

@@ -63,9 +63,9 @@ cover: { src: "/images/book-covers/lyrical-cover.jpg", width: 1200, height: 1800
 
 ### Replace a photograph
 
-Mark's own photographs are in `public/images/photos`. Two licensed stand-ins are still in use: the guitar on the Lyrical page and the old books on the Books page. To replace one, save the new picture in `public/images/photos`. In `src/data/images.ts`, update `src`, `width`, `height` and `alt`, set `temporary: false`, and delete `credit`. `public/images/social-preview.jpg` (1200 by 630) is the picture shown when a link is shared.
+Mark's own photographs are in `public/images/photos`. One licensed stand-in is still in use: the guitar on the Lyrical page. To replace it, save the new picture in `public/images/photos`. In `src/data/images.ts`, update `src`, `width`, `height` and `alt`, set `temporary: false`, and delete `credit`. `public/images/social-preview.jpg` (1200 by 630) is the picture shown when a link is shared.
 
-The two stand-ins are used under Creative Commons BY-SA licences, which require the credit shown in the footer. Keep it for as long as a temporary photograph is in use.
+The stand-in is used under a Creative Commons BY-SA licence, which requires the credit shown in the footer. Keep it for as long as a temporary photograph is in use.
 
 ### Publish a new blog post
 
