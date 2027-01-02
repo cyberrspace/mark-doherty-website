@@ -26,11 +26,11 @@ export const photos = {
     alt: "A brown hillside in front of snow-covered mountains under a clear blue sky",
     temporary: false,
   },
-  snow: {
-    src: "/images/photos/snowy-mountains.jpg",
-    width: 1235,
-    height: 926,
-    alt: "Snow-covered mountain ridges under a clear blue sky",
+  sailboat: {
+    src: "/images/photos/sailboat-at-sunset.jpg",
+    width: 1536,
+    height: 1152,
+    alt: "A person in a small boat with a red, yellow, and blue sail on calm water at sunset, with low hills on the horizon",
     temporary: false,
   },
   author: {
